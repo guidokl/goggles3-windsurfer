@@ -67,11 +67,10 @@ gained in front. They also point 22–28° lower, which is not in the plot. Henc
 
 ![Calculated gain when swapped, theory only](images/gain_theory_swapped.png)
 
-### The big unknown
+### Other antennas
 
-According to DJI the goggles have several antennas (2T4R). A community teardown shows six for video: the two fold-up ones, two in the
-forehead pad and two behind the nose bridge. Which of them an analog mod listens to is not known to us. If it is not the fold-up
-pair, these reflectors do nothing. This is the first thing to test, see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Analog mode uses the fold-up antennas. The goggles have further antennas inside the housing; the reflectors do not affect their gain, apart
+from some shadowing to the sides.
 
 ## 4. Fit
 

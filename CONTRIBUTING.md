@@ -42,19 +42,15 @@ Rules that keep it working:
 
 ## Open questions, most important first
 
-1. Does the analog mode use the fold-up antennas at all?
-2. Is there a measurable gain, and in which directions?
-3. Where is the antenna element inside the paddle?
-4. Do the hinges hold 4–6 g each in wind and while flying?
-5. Does the sleeve fit other pairs of goggles and other printers?
+1. Is there a measurable gain, and in which directions?
+2. Where is the antenna element inside the paddle?
+3. Do the hinges hold 4–6 g each in wind and while flying?
+4. Does the sleeve fit other pairs of goggles and other printers?
 
 ## Test procedure
 
-**Step 1, are the antennas in use?** Bare goggles, analog mode, quad on the ground and disarmed, on its lowest video power, far enough away that the
-picture is slightly noisy. Cover first one and then both fold-up antennas with aluminium foil. No change at all means that the reflectors
-cannot help.
-
-**Step 2, with and without reflector.** Same spot, same head position, video transmitter and channel unchanged, let the VTX warm up. Record
+Bare goggles against goggles with reflectors: same spot, same head position, quad on the ground and disarmed, on its lowest video power, far
+enough away that the picture is slightly noisy. Leave video transmitter and channel unchanged and let the VTX warm up. Record
 the goggles screen or RSSI if available. Alternate A-B-A-B at least five times, because multipath can change the signal by more
 than the expected gain when you move a few centimetres. Repeat at 0°, 30°, 60°, 90° and 180° to the quad.
 

@@ -4,22 +4,11 @@ Clip-on, 3D-printed parabolic reflectors for the two fold-up antennas of the **D
 video. The idea is the old Wi-Fi "windsurfer": a curved piece of foil behind an antenna that sends more of the signal
 where you need it. No soldering, nothing to open, pull it off and the goggles are stock again.
 
-> [!WARNING]
-> **So far this is a thought experiment.** All dB values, plots and tables here are **calculated for an ideal antenna**.
-> There has been **no range test, no signal test and no comparison flight**. It may turn out to do little or nothing.
-> Only the mechanical fit has been tried, on one pair of goggles.
+> [!NOTE]
+> **Theory only.** All dB values, plots and tables are calculated for an ideal antenna. There has been no range or signal test yet.
+> The fit was checked with an Allround prototype on one pair of goggles.
 
 ![The three parts](docs/images/parts.png)
-
-## Status
-
-| | State |
-|---|---|
-| Idea and geometry | done |
-| Gain | **theory only, never measured** |
-| Fit of the sleeve | test rings and one Allround prototype printed in PETG, fits one pair of goggles |
-| Long Range set | designed, not printed yet |
-| Are the fold-up antennas used in analog mode at all? | **unknown.** If not, the reflectors do nothing |
 
 ## The two versions
 
