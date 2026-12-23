@@ -223,7 +223,7 @@ def gain(name, title, panels):
             fig.text(xx, .118, {0: "front", 180: "back"}.get(ang, f"±{ang}°"), fontsize=12.5, color=INK2, ha="center")
             fig.text(xx, .09, f"{v:+.1f}".replace("-", "−"), fontsize=17, weight="bold", ha="center")
     fig.text(.5, .035, "Calculated values, dB. Model: ideal dipole on the focal line, no losses, horizontal plane only, no head, housing or antenna tilt.\n"
-             "Dashed: each antenna on its own. Values below −15 dB are clipped in the plot. If it works at all, expect less than this.",
+             "Dashed: each antenna on its own. Values below −15 dB are clipped in the plot. The real gain is expected to be lower.",
              ha="center", va="center", fontsize=12.5, color=INK2)
     save(fig, name)
 
