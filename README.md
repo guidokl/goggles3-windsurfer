@@ -4,10 +4,10 @@ Clip-on, 3D-printed parabolic reflectors for the two fold-up antennas of the **D
 video. The idea is the old Wi-Fi "windsurfer": a curved piece of foil behind an antenna that sends more of the signal
 where you need it. No soldering, nothing to open, pull it off and the goggles are stock again.
 
-**About this repo:** this is a hobby project to experiment with, not a finished product. The idea, measurements and test prints are mine; the
-repository itself (CAD scripts, calculation, pictures and documentation) was created by Claude Opus 5.6. Everything needed to continue is
-included: parametric scripts, dimensions, the reasoning behind them and the open questions. Fork it, change it, or point your own coding
-agent at [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/DESIGN.md](docs/DESIGN.md) and carry on from there.
+**About this repo:** this is a hobby project to experiment with, not a finished product. The repository (CAD scripts, calculation,
+pictures and documentation) was created by Claude Opus 5.6. Everything needed to continue is included: parametric scripts, dimensions,
+the reasoning behind them and the open questions. Fork it, change it, or point your own coding agent at
+[CONTRIBUTING.md](CONTRIBUTING.md) and [docs/DESIGN.md](docs/DESIGN.md) and carry on from there.
 
 > [!IMPORTANT]
 > **The printed part alone does nothing.** Plastic is practically transparent at 5.8 GHz. The reflector is the **aluminium tape** you stick on
