@@ -1,0 +1,90 @@
+# goggles3-windsurfer
+
+Clip-on, 3D-printed parabolic reflectors for the two fold-up antennas of the **DJI Goggles 3**, meant for analog 5.8 GHz
+video. The idea is the old Wi-Fi "windsurfer": a curved piece of foil behind an antenna that sends more of the signal
+where you need it. No soldering, nothing to open, pull it off and the goggles are stock again.
+
+> [!WARNING]
+> **So far this is a thought experiment.** All dB values, plots and tables here are **calculated for an ideal antenna**.
+> There has been **no range test, no signal test and no comparison flight**. It may turn out to do little or nothing.
+> Only the mechanical fit has been tried, on one pair of goggles.
+
+![The three parts](docs/images/parts.png)
+
+## Status
+
+| | State |
+|---|---|
+| Idea and geometry | done |
+| Gain | **theory only, never measured** |
+| Fit of the sleeve | test rings and one Allround prototype printed in PETG, fits one pair of goggles |
+| Long Range set | designed, not printed yet |
+| Are the fold-up antennas used in analog mode at all? | **unknown.** If not, the reflectors do nothing |
+
+## The two versions
+
+| | Allround | Long Range |
+|---|---|---|
+| Width | 50 mm | 70 mm |
+| Direction | each side about 20° outwards, as the antennas sit | sleeve turned by 27°, both straight ahead |
+| Parts | the same part twice | **L** and **R**, marked on the sleeve (wearer's side) |
+| Better than the bare antenna, in theory | up to about ±75° | up to about ±45° |
+
+**Theoretical gain in dB relative to the bare antenna. Calculated, not measured:**
+
+| Theory only | front | ±15° | ±30° | ±45° | ±60° | ±90° | back |
+|---|---|---|---|---|---|---|---|
+| Allround | +5.8 | +6.8 | +6.7 | +5.4 | +3.2 | −2.9 | −12.1 |
+| Long Range | +8.1 | +7.3 | +4.5 | +0.4 | −3.8 | −9.1 | −17.0 |
+| Long Range, L and R swapped by mistake | −0.8 | +2.9 | +6.4 | +8.0 | +7.5 | +1.0 | −10.5 |
+
+![Calculated gain, theory only](docs/images/gain_theory.png)
+
+The gain in front is paid for at the back: with either set you have to face the quad. How the numbers were made, and why
+reality should be worse, is in [docs/DESIGN.md](docs/DESIGN.md).
+
+## Print and assemble
+
+1. Print `stl/fit_ring_*.stl` first (3 mm high, a few minutes). They are 13.95 / 14.05 / 14.15 / 14.25 mm wide inside and carry
+   1 / 2 / 3 / 4 notches. The right one slides on without force and without side play. 14.05 fitted here and is what the
+   STLs use. For another width change `SLEEVE_W` in `cad/reflector.py`.
+2. Print the reflector **as oriented in the STL** (short webs on the bed): PETG, 0.2 mm layers, 2 walls, 3 mm outer brim, no
+   supports. One Allround is about 4 g and 30 minutes.
+3. Stick a 20 mm strip of foam tape (9 mm wide, 2 mm thick) inside the front wall, between the two small ribs, about 2 mm
+   from the opening.
+4. Hold the antenna near its hinge and slide the sleeve on until the tip touches the stops. Too tight: shorten the foam.
+5. When it fits, cover the smooth convex back with aluminium tape: 55 × 46 mm (Allround) or 82 × 46 mm (Long Range). It must
+   be real metal foil, not silver-coloured plastic.
+6. To remove it, pull on the sleeve, not on the reflector.
+
+## Good to know
+
+- **Receive-only use.** With a digital DJI system the goggles also transmit through their antennas. A reflector then raises the radiated
+  power in one direction (EIRP), which may break the limits where you live. Take it off for digital.
+- Analog reception on these goggles needs a third-party, closed-source mod
+  ([overview by Oscar Liang](https://oscarliang.com/dji-goggles-3-visor-analog-review/)). It is not part of this project.
+- Don't rely on this for safety. Test close by, keep a visual observer and a working failsafe.
+
+## Help wanted
+
+The most useful contribution is a **measurement**, also a disappointing one. A simple test procedure, the open questions and the setup
+for changing the parts are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+```
+cad/reflector.py    parametric model (CadQuery), writes stl/ and step/
+sim/gain.py         gain calculation, writes sim/gain.csv
+tools/render.py     draws docs/images/
+docs/DESIGN.md      reasoning, formulas, dimensions, limits of the model
+```
+
+## Credits
+
+- The reflector idea is not new: Michael Erskine's [Windsurfer template](https://freeantennas.com/projects/template/index.html)
+  and [Ez-12 template](https://freeantennas.com/projects/template2/index.html). No files from there are used.
+- Drafted with AI assistance (Claude): CAD, calculation and documentation.
+
+Not affiliated with or endorsed by DJI. "DJI" and "Goggles 3" are used only to say what the parts fit.
+
+## License
+
+[MIT](LICENSE) for everything in this repository: code, 3D models, pictures and documentation.
