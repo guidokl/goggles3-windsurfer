@@ -142,15 +142,24 @@ def fit_ring(inside_width, notches):
     return s
 
 
+RINGS = (13.95, 14.05, 14.15, 14.25)     # inside widths; 1, 2, 3, 4 notches
+
+
+def fit_ring_plate():
+    """All rings side by side in one file: print this before any reflector."""
+    s = cq.Workplane("XY")
+    for i, w in enumerate(RINGS):
+        s = s.add(fit_ring(w, i + 1).translate((22 * (i % 2) - 11, 16 * (i // 2) - 8, 0)))
+    return s.combine()
+
+
 # L / R = wearer's left / right. The Allround part is symmetric: print it twice.
 PARTS = {
     "allround": lambda: reflector(WIDTH_ALLROUND),
     "longrange_L": lambda: reflector(WIDTH_LONGRANGE, -ROT_LONGRANGE, "L"),
     "longrange_R": lambda: reflector(WIDTH_LONGRANGE, ROT_LONGRANGE, "R"),
-    "fit_ring_13.95": lambda: fit_ring(13.95, 1),
-    "fit_ring_14.05": lambda: fit_ring(14.05, 2),
-    "fit_ring_14.15": lambda: fit_ring(14.15, 3),
-    "fit_ring_14.25": lambda: fit_ring(14.25, 4),
+    "fit_rings_all": fit_ring_plate,
+    **{f"fit_ring_{w}": lambda w=w, n=n: fit_ring(w, n) for n, w in enumerate(RINGS, 1)},
 }
 
 

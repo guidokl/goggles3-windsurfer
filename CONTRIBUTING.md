@@ -25,7 +25,7 @@ All dimensions are constants at the top of `cad/reflector.py`.
 
 | You want | Change |
 |---|---|
-| looser or tighter sideways | `SLEEVE_W` (print fit rings first) |
+| looser or tighter sideways | `SLEEVE_W` (print `stl/fit_rings_all.stl` first; widths in `RINGS`) |
 | more or less foam pressure, other tape | `FOAM_GAP`, `FOAM_W` |
 | other wall thickness | `WALL`, a multiple of your line width |
 | other beam width | `WIDTH_ALLROUND`, `WIDTH_LONGRANGE` |

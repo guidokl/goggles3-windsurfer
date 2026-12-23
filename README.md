@@ -43,11 +43,25 @@ where you need it. No soldering, nothing to open, pull it off and the goggles ar
 The gain in front is paid for at the back: with either set you have to face the quad. How the numbers were made, and why
 reality should be worse, is in [docs/DESIGN.md](docs/DESIGN.md).
 
+## Check the fit first
+
+> [!IMPORTANT]
+> **Print the fit rings before you print a reflector.** The sleeve was fitted to one pair of goggles on one printer. A few tenths of a
+> millimetre decide between rattling and jamming, and every printer is a little different.
+
+[`stl/fit_rings_all.stl`](stl/fit_rings_all.stl) has four 3 mm high rings on one plate and prints in a few minutes. Use the same filament and
+settings as for the reflector.
+
+![Fit rings with notches](docs/images/fit_rings.png)
+
+1. Slide each ring onto the bare antenna from the tip, notches to the front, to about 10 and 24 mm below the tip. Never force it.
+2. The right one slides without force and has no side play. It will still wobble front to back, that is where the foam goes later.
+3. **2 notches (14.05 mm):** use the STLs as they are. **Any other ring:** set `SLEEVE_W` in `cad/reflector.py` to its width and run the
+   script, see [CONTRIBUTING.md](CONTRIBUTING.md). If none fits, add widths to `RINGS`.
+
 ## Print and assemble
 
-1. Print `stl/fit_ring_*.stl` first (3 mm high, a few minutes). They are 13.95 / 14.05 / 14.15 / 14.25 mm wide inside and carry
-   1 / 2 / 3 / 4 notches. The right one slides on without force and without side play. 14.05 fitted here and is what the
-   STLs use. For another width change `SLEEVE_W` in `cad/reflector.py`.
+1. Find your ring and set the width (see above).
 2. Print the reflector **as oriented in the STL** (short webs on the bed): PETG, 0.2 mm layers, 2 walls, 3 mm outer brim, no
    supports. One Allround is about 4 g and 30 minutes.
 3. Stick a 20 mm strip of foam tape (9 mm wide, 2 mm thick) inside the front wall, between the two small ribs, about 2 mm

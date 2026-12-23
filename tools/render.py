@@ -122,6 +122,15 @@ def hero():
     save(fig, "parts.png")
 
 
+def rings():
+    fig = plt.figure(figsize=(16, 6))
+    ax = fig.add_axes([.22, .1, .56, .84])
+    ax.imshow(view([(R.fit_ring_plate(), BLUE)], (0, 45, 100), (1300, 800), 1.3, up=(0, 0, 1)))
+    ax.axis("off")
+    fig.text(.5, .05, "Notches = inside width:   1 = 13.95    2 = 14.05    3 = 14.15    4 = 14.25 mm", ha="center", fontsize=16, weight="bold")
+    save(fig, "fit_rings.png")
+
+
 def principle():
     fig, (a, b) = plt.subplots(1, 2, figsize=(16, 8), gridspec_kw=dict(width_ratios=(1.25, 1)))
     fig.subplots_adjust(.02, .02, .98, .86, .06)
@@ -222,6 +231,7 @@ def gain(name, title, panels):
 if __name__ == "__main__":
     r = R.ROT_LONGRANGE
     hero()
+    rings()
     principle()
     gain("gain_theory.png", "Calculated gain: Allround and Long Range",
          [("allround", "Allround", "50 mm wide, each side ~20° outwards", BLUE, ("allround", 0, -20), ("allround", 0, 23)),
