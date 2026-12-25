@@ -1,5 +1,7 @@
 # goggles3-windsurfer
 
+![Long Range prototype on the DJI Goggles 3](docs/images/header.jpg)
+
 Clip-on, 3D-printed parabolic reflectors for the two fold-up antennas of the **DJI Goggles 3**, meant for analog 5.8 GHz
 video. The idea is the old Wi-Fi "windsurfer": a curved piece of foil behind an antenna that sends more of the signal
 where you need it. No soldering, nothing to open, pull it off and the goggles are stock again.
@@ -15,7 +17,7 @@ the reasoning behind them and the open questions. Fork it, change it, or point y
 
 > [!NOTE]
 > **Theory only.** All dB values, plots and tables are calculated for an ideal antenna. There has been no range or signal test yet.
-> The fit was checked with an Allround prototype on one pair of goggles.
+> Allround and Long Range prototypes have been printed and fitted to one pair of goggles.
 
 ![The three parts](docs/images/parts.png)
 
