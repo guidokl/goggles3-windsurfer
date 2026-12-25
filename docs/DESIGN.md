@@ -13,6 +13,14 @@ energy is only collected from one side at the expense of the other.
 The metal is aluminium tape on the back. At 5.8 GHz the skin depth in aluminium is about 1.1 µm, so any normal foil is thick enough.
 The thin PETG in front of it is close to transparent at this frequency.
 
+Tape on the inside works as well: it moves the reflecting surface only 0.84 mm towards the antenna, which changes the calculated gain by about
+0.1 dB. A bare vertical strip in the middle matters more (Long Range, theory only):
+
+| Bare strip in the middle | none | 6 mm | 12 mm | 18 mm | 24 mm |
+|---|---|---|---|---|---|
+| Gain in front, dB | +8.1 | +8.1 | +8.0 | +7.6 | +6.9 |
+| Towards the back, dB | −17 | −19 | −14 | −6 | −1 |
+
 ## 2. Choosing the numbers
 
 Wavelength at 5.8 GHz: λ = 299.8 / 5.8 = **51.7 mm**.

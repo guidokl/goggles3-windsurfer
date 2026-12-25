@@ -13,7 +13,7 @@ the reasoning behind them and the open questions. Fork it, change it, or point y
 
 > [!IMPORTANT]
 > **The printed part alone does nothing.** Plastic is practically transparent at 5.8 GHz. The reflector is the **aluminium tape** you stick on
-> the curved back, the print only holds it in shape.
+> the curved part, the print only holds it in shape.
 
 > [!NOTE]
 > **Theory only.** All dB values, plots and tables are calculated for an ideal antenna. There has been no range or signal test yet.
@@ -67,8 +67,11 @@ settings as for the reflector.
 3. Stick a 20 mm strip of foam tape (9 mm wide, 2 mm thick) inside the front wall, between the two small ribs, about 2 mm
    from the opening.
 4. Hold the antenna near its hinge and slide the sleeve on until the tip touches the stops. Too tight: shorten the foam.
-5. **Required:** when it fits, cover the whole smooth convex back with aluminium tape: 55 × 46 mm (Allround) or 82 × 46 mm (Long Range). It must
-   be real metal foil, not silver-coloured plastic.
+5. **Required:** when it fits, cover the curved part with aluminium tape. It must be real metal foil, not silver-coloured plastic. Both sides work:
+   - **Back (cleanest):** one piece on the smooth outside, 55 × 46 mm (Allround) or 82 × 46 mm (Long Range).
+   - **Inside, facing the antenna** (as in the photo above): three pieces, because the webs are in the way. Do not leave out the strip behind the
+     sleeve. Gaps of a few millimetres at the webs do not matter in the calculation.
+   - Keep the tape off the sleeve itself, it would shield the antenna.
 6. To remove it, pull on the sleeve, not on the reflector.
 
 ## Good to know

@@ -118,7 +118,7 @@ def hero():
         a.imshow(view([(R.PARTS[part](), col), (paddle(turn), GREY)], (35, 100, -45), (1000, 900)))
         a.set_title(title, fontsize=17, weight="bold", pad=8)
         a.axis("off")
-    fig.text(.5, .055, "Needs aluminium tape on the curved back. The plastic alone does not reflect.", ha="center", fontsize=16, weight="bold")
+    fig.text(.5, .055, "Needs aluminium tape on the curved part, back or inside. The plastic alone does not reflect.", ha="center", fontsize=16, weight="bold")
     fig.text(.5, .015, "Seen from the front as worn. Grey: simplified stand-in for the fold-up antenna.", ha="center", fontsize=12, color=INK2)
     save(fig, "parts.png")
 
