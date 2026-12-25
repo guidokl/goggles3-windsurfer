@@ -78,8 +78,7 @@ settings as for the reflector.
 
 - **Receive-only use.** With a digital DJI system the goggles also transmit through their antennas. A reflector then raises the radiated
   power in one direction (EIRP), which may break the limits where you live. Take it off for digital.
-- Analog reception on these goggles needs a third-party, closed-source mod
-  ([overview by Oscar Liang](https://oscarliang.com/dji-goggles-3-visor-analog-review/)). It is not part of this project.
+- Analog reception on these goggles needs an analog mod. It is not part of this project.
 - Don't rely on this for safety. Test close by, keep a visual observer and a working failsafe.
 
 ## Help wanted
